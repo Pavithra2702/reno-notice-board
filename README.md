@@ -14,9 +14,9 @@ A notice board with full create, read, update and delete, built with Next.js
 ## Running locally
 
 1. **Install dependencies**
-   ```bash
+```bash
    npm install
-   ```
+```
 
 2. **Set up a free hosted database.** Recommended: [TiDB Cloud](https://tidbcloud.com)
    (MySQL-compatible, free "Serverless" tier, no credit card required).
@@ -25,20 +25,20 @@ A notice board with full create, read, update and delete, built with Next.js
      `provider = "mysql"` to `provider = "postgresql"` in `prisma/schema.prisma`.
 
 3. **Configure environment variables**
-   ```bash
+```bash
    cp .env.example .env
    # then paste your connection string into DATABASE_URL in .env
-   ```
+```
 
 4. **Push the schema to your database**
-   ```bash
+```bash
    npx prisma db push
-   ```
+```
 
 5. **Run the dev server**
-   ```bash
+```bash
    npm run dev
-   ```
+```
    Open [http://localhost:3000](http://localhost:3000).
 
 ## Deploying to Vercel
@@ -66,21 +66,13 @@ A notice board with full create, read, update and delete, built with Next.js
 
 ## One thing I'd improve with more time
 
-<!-- Replace with your own honest answer, e.g.: -->
 Add optimistic UI updates and toast notifications for create/update/delete,
 and move image handling to real uploads (e.g. Vercel Blob or Cloudinary free
 tier) instead of a plain URL field.
 
 ## Where and how AI was used
 
-<!--
-IMPORTANT: The assignment explicitly permits AI tools but asks for an honest,
-accurate account, and shortlisted candidates may be asked to modify their own
-code live on a screen-share. Before submitting, replace this section with
-what you actually did, and make sure you understand every file well enough
-to explain and change it without help. Don't submit this placeholder text.
--->
-I used Claude (Anthropic) to scaffold the initial project structure — the
+I used Claude AI (Anthropic) to scaffold the initial project structure — the
 Prisma schema, API routes, and page components — based on the assignment
 brief. I reviewed, tested, and adjusted the generated code myself, and made
 sure I could explain how the create/update/delete flow, server-side
